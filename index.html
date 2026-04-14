@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartilha Digital - Descarte Consciente</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+body{
+  font-family:'Poppins',sans-serif;
+  background: linear-gradient(to bottom right, #ecfdf5, #ffffff);
+}
+.section{max-width:1000px;margin:auto;padding:60px 20px;}
+.card{
+  background:white;
+  border-radius:16px;
+  padding:25px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  margin-bottom:30px;
+  transition:0.3s;
+}
+.card:hover{transform:translateY(-5px)}
+h1,h2,h3{color:#065f46}
+.btn{
+  background:#10b981;
+  color:white;
+  padding:12px 24px;
+  border-radius:25px;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-top:10px
+}
+.btn:hover{background:#059669}
+.nav{
+  position:sticky;
+  top:0;
+  background:white;
+  padding:15px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  z-index:1000;
+}
+.nav a{
+  margin:0 10px;
+  color:#065f46;
+  font-weight:500;
+  text-decoration:none;
+}
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background: url('https://images.unsplash.com/photo-1588776814546-ec7e4d0b0d35') center/cover;
+  color:white;
+}
+.overlay{
+  background:rgba(0,0,0,0.5);
+  padding:60px 20px;
+  border-radius:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="nav text-center">
+  <a href="#inicio">Início</a>
+  <a href="#como">Como descartar</a>
+  <a href="#onde">Onde descartar</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="overlay">
+    <h1 class="text-4xl font-bold">Descarte Consciente 💊🌱</h1>
+    <p class="mt-4">Proteja sua saúde e o meio ambiente com atitudes simples</p>
+    <a href="#conteudo" class="btn">
+      <i class="fa-solid fa-book-open"></i>
+      Começar
+    </a>
+  </div>
+</section>
+
+<!-- CONTEÚDO -->
+<section id="conteudo" class="section">
+
+<div class="card">
+<h2><i class="fa-solid fa-globe"></i> Por que descartar corretamente?</h2>
+<p>Evita contaminação da água, do solo e protege pessoas e animais.</p>
+</div>
+
+<div class="card">
+<h2><i class="fa-solid fa-triangle-exclamation"></i> O que NÃO fazer</h2>
+<ul>
+<li>❌ Não jogar no lixo comum</li>
+<li>❌ Não jogar no vaso ou pia</li>
+<li>❌ Não queimar ou enterrar</li>
+</ul>
+</div>
+
+<div id="como" class="card">
+<h2><i class="fa-solid fa-list-check"></i> Como descartar corretamente</h2>
+<ol>
+<li>✔ Separe medicamentos vencidos</li>
+<li>✔ Mantenha na embalagem</li>
+<li>✔ Leve até um ponto de coleta</li>
+</ol>
+</div>
+
+<div class="card">
+<h2><i class="fa-solid fa-box"></i> Embalagens</h2>
+<p>Caixas e bulas podem ir para reciclagem se não tiverem contato com o remédio.</p>
+</div>
+
+<div id="onde" class="card">
+<h2><i class="fa-solid fa-map-location-dot"></i> Onde descartar?</h2>
+<p>Farmácias, UBS e pontos de coleta.</p>
+<a href="https://logmed.org.br/" class="btn" target="_blank">
+  <i class="fa-solid fa-location-crosshairs"></i>
+  Saiba mais como descartar
+</a>
+</div>
+
+<div class="card">
+<h2><i class="fa-solid fa-leaf"></i> Por que isso importa?</h2>
+<p>Evita a contaminaçã do solo, protege a saúde de pessoas e animais, evita acidentes como seringas usadas e reduz o risco de automedicação </p>
+</div>
+
+</section>
+
+<!-- ENGENHARIA DE REQUISITOS -->
+<section class="section">
+
+<div class="card">
+<h2><i class="fa-solid fa-gears"></i> Engenharia de Requisitos</h2>
+</div>
+
+<div class="card">
+<h3>Requisitos Funcionais</h3>
+<p><strong>Cartilha:</strong></p>
+<ul>
+<li>Apresentar informações sobre descarte correto</li>
+<li>Explicar riscos do descarte inadequado</li>
+<li>Orientar sobre pontos de coleta</li>
+<li>Deixar as familias em alerta sobre o assunto</li>
+</ul>
+
+<p><strong>Site:</strong></p>
+<ul>
+<li>Acesso digital à cartilha</li>
+<li>Busca por pontos de coleta</li>
+<li>Navegação entre temas</li>
+<li>Mais informativo</li>
+</ul>
+
+<p><strong>Aplicativo:</strong></p>
+<ul>
+<li>Localizar pontos próximos</li>
+<li>Exibir instruções rápidas</li>
+<li>Acesso offline</li>
+<li>Sem necessidade de login</li>
+<li>Interatividade com as pessoas mais jovens</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Requisitos Não Funcionais</h3>
+<ul>
+<li>Linguagem simples e acessível</li>
+<li>Conteúdo direto e organizado</li>
+<li>Interface intuitiva</li>
+<li>Carregamento rápido</li>
+<li>Compatível com celular e computador</li>
+<li>Acessibilidade</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Levantamento de Requisitos</h3>
+<p><strong>Usuários-alvo:</strong> Público geral</p>
+<p><strong>Necessidade:</strong> Saber onde descartar medicamentos e ter conhecimento sobre</p>
+<p><strong>Problemas resolvidos:</strong></p>
+<ul>
+<li>Descarte incorreto</li>
+<li>Dificuldade em encontrar pontos</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Interface Humano-Computador</h3>
+<ul>
+<li>Uso fácil e intuitivo</li>
+<li>Navegação simples</li>
+<li>Memorização fácil para usuários recorrentes</li>
+</ul>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center p-6 bg-emerald-600 text-white">
+<p>Projeto educacional - Descarte Consciente</p>
+</footer>
+
+</body>
+</html>
